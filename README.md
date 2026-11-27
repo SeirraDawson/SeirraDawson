@@ -1,17 +1,20 @@
 # Hey, I'm Seirra 👋
 
-> Cybersecurity professional-in-training · Terminal automation builder · U.S. Army Veteran · Fort Mill, SC
+> Terminal automation builder · U.S. Army Veteran · Fort Mill, SC
+
+I spent 17 years in HR, payroll, and compensation, where controls, audits, and accurate data were part of the daily job. Now I'm moving that experience into cybersecurity **Governance, Risk, and Compliance (GRC)**.
 
 ---
 
 ## 🎯 What I'm Working On
 
-- 🔐 Active **home security lab** — Kali Linux, DVWA, live offensive security practice
-- 🎓 **UMGC Cybersecurity Management & Policy Graduate Certificate** — enrolling August 2026
-  - CMAP 605 · CMAP 615 · CMAP 625 · CMAP 635
-- 📚 Studying for **CompTIA Security+** (target: May 2027)
-- 🤖 Running a fully automated terminal ecosystem for productivity and learning
-- 🏢 Founder — **Zuri Global Solutions LLC** (SDVOSB · WOSB)
+- 🎓 **UMGC Graduate Certificate in Cybersecurity Management & Policy** (in progress, finishing May 2027)
+  - ✅ CMAP 605
+  - 📖 CMAP 615 Cybersecurity Defense Strategies (now)
+  - ⏭️ CMAP 625 Cybersecurity Risk Management (Jan 2027)
+  - ⏭️ CMAP 635 Cybersecurity Governance (Mar 2027)
+- 🗂️ Building a **GRC portfolio**: risk assessments, policies, and control mappings
+- 🤖 Running and maintaining a self-checking terminal automation setup on macOS
 
 ---
 
@@ -30,29 +33,32 @@
 
 ## 🚀 Featured Projects
 
-### [Terminal_GIT](https://github.com/SeirraDawson/Terminal_GIT) — macOS Terminal Automation Ecosystem
+### [Terminal_GIT](https://github.com/SeirraDawson/Terminal_GIT): macOS Terminal Automation Hub
 
-A production-grade automation hub built entirely from the command line:
+A personal automation hub built from the command line:
 
-- **CISSP Study Tracker** — logs sessions, tracks all 8 domains, maintains streaks, counts down to exam dates
-- **GRC Study Generator** — AI-powered study material in Markdown, JSON flashcards, and PDF
-- **Live Menubar** — Sketchybar showing git branch, CPU, memory, weather, Ollama status
-- **Morning Standup** — one command delivers calendar, weather, live news, world clock, daily quote
-- **15 automated cron jobs** — backups, git sync, study reminders, weekly reports
-- **Security tools** — nmap + tshark with custom aliases and cheat sheets
-- **100+ custom aliases** and functions across 1000+ lines of zshrc
+- **Deny-by-default nightly backup**: only safelisted folders get committed; documents and media are blocked and reported
+- **`doctor` health check**: catches broken paths in my shell config and scheduled jobs before they fail silently
+- **Live menu bar** (SketchyBar): git branch, CPU, memory, battery, weather, and backup status
+- **Morning standup**: one command for calendar, weather, news, and a daily quote
+- **Scheduled jobs** for backups, backup verification, disk monitoring, and weekly reports
+- **Security tools**: nmap and tshark with custom aliases and cheat sheets
 
----
+### Home Storage & Backup Project (UGreen NAS)
 
-### Home Security Lab — Kali Linux + DVWA
+Planning and running a home storage cleanup with an audit mindset:
 
-Active offensive security lab running on Apple Silicon:
+- Mirrored (RAID 1) storage plus Time Machine backups
+- Duplicate detection and safe cleanup, with a review list before anything is removed
+- Written lessons-learned log after each phase
 
-- Kali Linux ARM64 via UTM with isolated host-only network (192.168.128.x)
-- DVWA in Docker — live target for web application attack practice
-- Completed: enumeration (nmap/nikto/dirb), SQL injection, MD5 hash extraction and cracking
-- Tools: sqlmap, John the Ripper, tshark, netcat, curl
-- All sessions logged to Terminal_GIT with structured notes
+### Home Security Lab: Kali Linux + DVWA
+
+Hands-on lab on Apple Silicon, used to understand the attacks that controls are meant to stop:
+
+- Kali Linux ARM64 in UTM on an isolated host-only network
+- DVWA in Docker as a practice target
+- Practiced enumeration (nmap, nikto, dirb), SQL injection, and password hash cracking
 
 ---
 
@@ -67,42 +73,27 @@ Active offensive security lab running on Apple Silicon:
 ## 🎓 Learning Path
 
 ```
-2026 ──── UMGC Cybersecurity Graduate Certificate (August — enrolling now)
-            CMAP 605 · CMAP 615 · CMAP 625 · CMAP 635
-
-2027 ──── CompTIA Security+ exam (post-May)
-
-2028+ ─── CISSP (long-term goal)
+Fall 2026 ─── UMGC CMAP 605 ✅ · CMAP 615 (in progress)
+Early 2027 ── CMAP 625 Risk Management
+Spring 2027 ─ CMAP 635 Governance · certificate complete (May)
 ```
-
----
-
-## 📰 What I'm Reading
-
-I follow 19 security RSS feeds daily including:
-- Krebs on Security
-- CISA Cybersecurity Advisories
-- Schneier on Security
-- NIST Cybersecurity Blog
-- Dark Reading
-- Google Project Zero
 
 ---
 
 ## 🔐 Security Interests
 
-- **GRC** — Governance, Risk, and Compliance
-- **Network Security** — packet analysis, port scanning, protocol forensics
-- **Offensive Security** — web application attacks, enumeration, credential attacks
+- **GRC**: Governance, Risk, and Compliance
+- **Risk Management**: assessing, scoring, and tracking risk
+- **Audit & Controls**: SOX, control testing, evidence and workpapers
+- **Security Frameworks**: NIST CSF, NIST 800-53
 - **Identity and Access Management**
-- **Incident Response**
-- **Security Automation** — building tools that make security workflows faster
+- **Security Automation**: tools that make compliance work faster and more reliable
 
 ---
 
 ## 🪖 Veteran
 
-U.S. Army veteran bringing discipline, mission focus, and operational security mindset to cybersecurity. Founder of **Zuri Global Solutions LLC**, a Service-Disabled Veteran-Owned Small Business (SDVOSB) and Women-Owned Small Business (WOSB).
+U.S. Army veteran (CPT) bringing discipline, mission focus, and an operational security mindset to cybersecurity.
 
 ---
 
