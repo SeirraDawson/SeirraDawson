@@ -80,17 +80,6 @@ Spring 2027 ─ CMAP 635 Governance · certificate complete (May)
 
 ---
 
-## 🔐 Security Interests
-
-- **GRC**: Governance, Risk, and Compliance
-- **Risk Management**: assessing, scoring, and tracking risk
-- **Audit & Controls**: SOX, control testing, evidence and workpapers
-- **Security Frameworks**: NIST CSF, NIST 800-53
-- **Identity and Access Management**
-- **Security Automation**: tools that make compliance work faster and more reliable
-
----
-
 ## 🪖 Veteran
 
 U.S. Army veteran (CPT) bringing discipline, mission focus, and an operational security mindset to cybersecurity.
